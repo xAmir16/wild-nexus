@@ -1,4 +1,4 @@
 # wild-nexus
 
-Development progress: step 7 of 10.
+Development progress: step 8 of 10.
 Language: java.
